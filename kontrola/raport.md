@@ -1,25 +1,24 @@
-# Kontrola aktualności KDR AI — 2026-11-02
+# Kontrola aktualności KDR AI — 2026-11-09
 
-Tryb: **pełny przegląd**. Karty: 132, dokumenty w rejestrze: 75.
+Tryb: **tygodniowy (zmiany źródeł online)**. Karty: 132, dokumenty w rejestrze: 75.
 
 | Priorytet | Liczba |
 | --- | --- |
 | Wysoki | 1 |
-| Średni | 0 |
-| Niski | 42 |
+| Średni | 1 |
+| Niski | 0 |
 
 ## Wysoki — wymaga decyzji
 
 **Nowe lub usunięte dokumenty na stronie**
 
-- [ ] MSWiA — Akademia OLiOC (tematy miesięcy) — nowy: [Hearing an air- raid alert? - poster in a version for printing HEARING&#8203;_AN&#8203;_AIR-RAID&#8203;_ALERT.pdf 4.92MB](https://www.gov.pl/attachment/0b51e76b-1a0f-4af1-9743-792812a550e9); nowy: [RCB alerts - poster in a version for printing RCB&#8203;_Aletrs.pdf 3.95MB](https://www.gov.pl/attachment/9c60571d-82af-4356-ab7f-4b4eebba8df0); nowy: [Alerty RCB - plakat do druku PAR&#8203;_-&#8203;_CMYK.pdf 3.62MB](https://www.gov.pl/attachment/b03f8eb2-227e-46fe-9413-5f1035a5566e). Możliwe nowe wydanie — sprawdź i zdecyduj o aktualizacji kart. [źródło](https://www.gov.pl/web/olioc/akdemia-olioc) _Karty (41): KARTA-OLIOC-AGREGAT-PRADOTWORCZY, KARTA-OLIOC-ALARM-ATAK-Z-POWIETRZA, KARTA-OLIOC-ALERTY-RCB-I-RSO, KARTA-OLIOC-APTECZKA-LEKI-I-HIGIENA, KARTA-OLIOC-BEZPIECZENSTWO-DOM-SZKOLA-PRACA, KARTA-OLIOC-BEZPIECZNY-TELEFON-I-KONTA, KARTA-OLIOC-BLACKOUT-PIERWSZE-DZIALANIA, KARTA-OLIOC-CZUJKI-DYMU-I-CZADU, …_
+- [ ] KG PSP — wykaz zasad organizacji ratownictwa w KSRG — nowy: [(2026) Zasady organizacji ratownictwa wodno-nurkowego (2026)​&#8203;_Zasady​&#8203;_organizacji​&#8203;_ratownictwa​&#8203;_wodno&#8203;_nurkowego​&#8203;_w​&#8203;_ksrg.pdf 1.31MB](https://www.gov.pl/attachment/6b7b5935-0545-4126-929e-832e48ea4009); usunięty: (2020) Zasady organizacji ratownictwa wodnego (2020)&#8203;_Zasady&#8203;_organizacji&#8203;_ratownictwa&#8203;_wodnego&#8203;_w&#8203;_ksrg.zip 28.75MB. Możliwe nowe wydanie — sprawdź i zdecyduj o aktualizacji kart. [źródło](https://www.gov.pl/web/kgpsp/zasady-ksrg) _Karty (22): KARTA-CHEM-ZAKRES-PODSTAWOWY-KDR, KARTA-KPP-AMPUTACJA-URAZOWA, KARTA-KPP-KOBIETA-W-CIAZY-ZAGROZENIE, KARTA-KPP-OBRAZENIA-BRZUCHA, KARTA-KPP-OBRAZENIA-GLOWY, KARTA-KPP-OBRAZENIA-KLATKI-PIERSIOWEJ, KARTA-KPP-OBRAZENIA-KREGOSLUPA, KARTA-KPP-OBRAZENIA-MIEDNICY, …_
 
-## Niski — porządkowe
+## Średni — do sprawdzenia
 
-- [ ] **Dokument bez daty wydania** (30): doc-b1-choroby-zakazne, doc-b2-przesylka, doc-b21-przesylka, doc-b22-przesylka, doc-r1-radiologia, doc-r2-radiologia, doc-kpp-abcde-als, doc-kpp-procedura-01, doc-kpp-procedura-02, doc-kpp-procedura-03, doc-kpp-procedura-04, doc-kpp-procedura-05, doc-kpp-procedura-06, doc-kpp-procedura-07, doc-kpp-procedura-08, doc-kpp-procedura-09, doc-kpp-procedura-10, doc-kpp-procedura-11, doc-kpp-procedura-12, doc-kpp-procedura-13, doc-kpp-procedura-14, doc-kpp-procedura-15, doc-kpp-procedura-16, doc-kpp-procedura-17, doc-kpp-procedura-18, doc-kpp-procedura-19, doc-kpp-procedura-20, doc-msa-altair-4x-manual, doc-checklista-niebezpieczna-przesylka, doc-polon-alfa-rk-100-2-manual
-- [ ] **Karta bez daty aktualizacji** (2): KARTA-ORG-CBRNE-DODATKOWE-USTALENIA-SZKOLENIA, KARTA-ORG-WYTYCZNE-WSPOLDZIALANIA-CBRNE
-- [ ] **Starsze wydanie — aktualność potwierdzona** (8): doc-ptasia-grypa-h5n8, doc-katastrofa-budowlana-2020, doc-lacznosc-kdr-2014, doc-acetylen-szp-2020, doc-zodr-2013, doc-rozkaz-8-2019-lacznosc, doc-icsc-0492-hcn, doc-zasady-drogi-2012
-- [ ] **Źródło niedostępne publicznie** (2): KARTA-ORG-CBRNE-DODATKOWE-USTALENIA-SZKOLENIA, KARTA-ORG-WYTYCZNE-WSPOLDZIALANIA-CBRNE
+**Zmieniona treść strony źródłowej**
+
+- [ ] POLON-ALFA RK-100-2 - aktualna strona produktu — treść różni się od pomiaru z 2026-10-25. Przejrzyj zmiany. [źródło](https://polon-alfa.com/produkty/rk-10/) _Karty (1): KARTA-SPRZET-POLON-ALFA-RK-100-2_
 
 ## Jak zamknąć ustalenie
 
