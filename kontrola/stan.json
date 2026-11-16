@@ -153,7 +153,7 @@
         "https://polon-alfa.com/wp-content/uploads/2024/01/kk_RK-100-2_1.pdf": "https://polon-alfa.com/wp-content/uploads/2024/01/kk_RK-100-2_1.pdf",
         "https://polon-alfa.com/wp-content/uploads/2025/10/kodeks_etyczny_P-A.pdf": "Kodeks etyczny"
       },
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-11-09"
     }
   },
@@ -352,7 +352,7 @@
     "ilo-icsc-0492": {
       "odcisk": "6ff9a8df82c38724d7af60ae26c7e6dc66d5841bbdefa21e2ae935963472c0bb",
       "linki": {},
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-10-25"
     },
     "kgpsp-dpr-dokumenty": {
@@ -403,7 +403,7 @@
     "eli-rozp-ksrg-2026": {
       "odcisk": "8ebb94c9b507f1f924bb9d62efb0b9e40bb1f3d7fbb3d6e9df6dd1bd97a211de",
       "linki": {},
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-11-02"
     },
     "kppsp-koscierzyna-bsp": {
@@ -483,7 +483,7 @@
         "https://eli.gov.pl/api/acts/DU/2025/642/text/I/D20250642-53.pdf": "D20250642-53.pdf",
         "https://eli.gov.pl/api/acts/DU/2025/642/text/I/D20250642-54.pdf": "D20250642-54.pdf"
       },
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-11-02"
     },
     "eli-rid-2025": {
@@ -502,7 +502,7 @@
         "https://eli.gov.pl/api/acts/DU/2025/593/text/I/D20250593-11.pdf": "D20250593-11.pdf",
         "https://eli.gov.pl/api/acts/DU/2025/593/text/I/D20250593-12.pdf": "D20250593-12.pdf"
       },
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-11-02"
     }
   },
@@ -644,21 +644,21 @@
       "url": "https://edziennik.straz.gov.pl/DU_PSP/2019/7/akt.pdf",
       "odcisk": "e3a74443ae5371beade66dd84f24a17ce99e5e1197af0f833a5de06db5cc3534",
       "rozmiar": 2484898,
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-10-25"
     },
     "doc-sds-co-5-1": {
       "url": "https://www.messer.pl/documents/2385185/3911341/Tlenek+w%C4%99gla.pdf/f787d21c-4711-7b8d-d1f0-fb20e672a474?download=true",
       "odcisk": "626ce0e8ed86d65006561d6874847d3d695121a292210414a653e885323b40fa",
       "rozmiar": 282769,
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-10-25"
     },
     "doc-sds-amoniak-6-0": {
       "url": "https://www.messer.pl/documents/2385185/3911341/Amoniak.pdf/62d62800-f0a2-6858-6e71-ad6ef12092ab?download=true",
       "odcisk": "a004debc0c4124ec18b030bbc9071761e8ba4d38366a17a57ff0700222d6b4f5",
       "rozmiar": 427761,
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-10-25"
     },
     "doc-zasady-drogi-2012": {
@@ -707,7 +707,7 @@
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/872/text.pdf",
       "odcisk": "6dcc8fcd9f474ee7ba44bf40ff6d379b732bd79c619625d5154c04606733e687",
       "rozmiar": 2833339,
-      "sprawdzono": "2026-11-09",
+      "sprawdzono": "2026-11-16",
       "zmieniono": "2026-11-02"
     },
     "doc-bsp-militarny-v2-2026": {
