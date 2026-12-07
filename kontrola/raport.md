@@ -1,12 +1,12 @@
-# Kontrola aktualności KDR AI — 2026-11-30
+# Kontrola aktualności KDR AI — 2026-12-07
 
-Tryb: **tygodniowy (zmiany źródeł online)**. Karty: 132, dokumenty w rejestrze: 75.
+Tryb: **pełny przegląd**. Karty: 132, dokumenty w rejestrze: 75.
 
 | Priorytet | Liczba |
 | --- | --- |
 | Wysoki | 1 |
-| Średni | 5 |
-| Niski | 0 |
+| Średni | 1 |
+| Niski | 42 |
 
 ## Wysoki — wymaga decyzji
 
@@ -16,13 +16,16 @@ Tryb: **tygodniowy (zmiany źródeł online)**. Karty: 132, dokumenty w rejestrz
 
 ## Średni — do sprawdzenia
 
-**Źródło niedostępne**
+**Zmieniona treść strony źródłowej**
 
-- [ ] ELI — ADR 2025 (Dz.U. 2025 poz. 642): zmiany, tekst jednolity — odpowiedź HTTP 500. [źródło](https://eli.gov.pl/eli/DU/2025/642/ogl) _Karty (3): KARTA-CHEM-ADR-NALEPKI-OSTRZEGAWCZE, KARTA-CHEM-ADR-RID-NUMERY-ZAGROZENIA, KARTA-CHEM-ADR-RID-TABLICA-POMARANCZOWA_
-- [ ] Oryginał „Zasady organizacji ratownictwa medycznego w krajowym systemie ratowniczo-gaśniczym” — błąd połączenia (ECONNRESET). [źródło](https://www.gov.pl/attachment/7eab7cb1-e1c5-49a9-84d9-6eb13eb56052) _Karty (1): WYP-MAS-01_
-- [ ] Oryginał „Załącznik nr 7 – Rekomendowane zasady współpracy z jednostkami systemu PRM” — błąd połączenia (ECONNRESET). [źródło](https://www.gov.pl/attachment/5c676a2d-bf0f-4fce-88cb-0006342146af) _Karty (1): WYP-MAS-01_
-- [ ] Oryginał „Zasady organizacji sztabu na potrzeby prowadzenia działań ratowniczych” — błąd połączenia (ECONNRESET). [źródło](https://www.gov.pl/attachment/b7dd968a-121b-473b-92d4-3c2f11cc4929) _Karty (1): KARTA-ORG-ZASADY-ORGANIZACJI-SZTABU_
-- [ ] Oryginał „Zasady organizacji ratownictwa chemicznego i ekologicznego w krajowym systemie ratowniczo-gaśniczym” — błąd połączenia (ECONNRESET). [źródło](https://www.gov.pl/attachment/89034c06-f751-4b01-9f8c-683b80e34eb5) _Karty (1): KARTA-CHEM-ZAKRES-PODSTAWOWY-KDR_
+- [ ] POLON-ALFA RK-100-2 - aktualna strona produktu — treść różni się od pomiaru z 2026-11-09. Przejrzyj zmiany. [źródło](https://polon-alfa.com/produkty/rk-10/) _Karty (1): KARTA-SPRZET-POLON-ALFA-RK-100-2_
+
+## Niski — porządkowe
+
+- [ ] **Dokument bez daty wydania** (30): doc-b1-choroby-zakazne, doc-b2-przesylka, doc-b21-przesylka, doc-b22-przesylka, doc-r1-radiologia, doc-r2-radiologia, doc-kpp-abcde-als, doc-kpp-procedura-01, doc-kpp-procedura-02, doc-kpp-procedura-03, doc-kpp-procedura-04, doc-kpp-procedura-05, doc-kpp-procedura-06, doc-kpp-procedura-07, doc-kpp-procedura-08, doc-kpp-procedura-09, doc-kpp-procedura-10, doc-kpp-procedura-11, doc-kpp-procedura-12, doc-kpp-procedura-13, doc-kpp-procedura-14, doc-kpp-procedura-15, doc-kpp-procedura-16, doc-kpp-procedura-17, doc-kpp-procedura-18, doc-kpp-procedura-19, doc-kpp-procedura-20, doc-msa-altair-4x-manual, doc-checklista-niebezpieczna-przesylka, doc-polon-alfa-rk-100-2-manual
+- [ ] **Karta bez daty aktualizacji** (2): KARTA-ORG-CBRNE-DODATKOWE-USTALENIA-SZKOLENIA, KARTA-ORG-WYTYCZNE-WSPOLDZIALANIA-CBRNE
+- [ ] **Starsze wydanie — aktualność potwierdzona** (8): doc-ptasia-grypa-h5n8, doc-katastrofa-budowlana-2020, doc-lacznosc-kdr-2014, doc-acetylen-szp-2020, doc-zodr-2013, doc-rozkaz-8-2019-lacznosc, doc-icsc-0492-hcn, doc-zasady-drogi-2012
+- [ ] **Źródło niedostępne publicznie** (2): KARTA-ORG-CBRNE-DODATKOWE-USTALENIA-SZKOLENIA, KARTA-ORG-WYTYCZNE-WSPOLDZIALANIA-CBRNE
 
 ## Jak zamknąć ustalenie
 
